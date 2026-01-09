@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json.schemastore.org/launchsettings.json",
+  "profiles": {
+    "https": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": true,
+      "applicationUrl": "https://parkingshenanigans.dev.localhost:17217;http://parkingshenanigans.dev.localhost:15131",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "DOTNET_ENVIRONMENT": "Development",
+        "ASPIRE_DASHBOARD_OTLP_ENDPOINT_URL": "https://localhost:21057",
+        "ASPIRE_DASHBOARD_MCP_ENDPOINT_URL": "https://localhost:23150",
+        "ASPIRE_RESOURCE_SERVICE_ENDPOINT_URL": "https://localhost:22193"
+      }
+    },
+    "http": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": true,
+      "applicationUrl": "http://parkingshenanigans.dev.localhost:15131",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "DOTNET_ENVIRONMENT": "Development",
+        "ASPIRE_DASHBOARD_OTLP_ENDPOINT_URL": "http://localhost:19048",
+        "ASPIRE_DASHBOARD_MCP_ENDPOINT_URL": "http://localhost:18227",
+        "ASPIRE_RESOURCE_SERVICE_ENDPOINT_URL": "http://localhost:20035"
+      }
+    }
+  }
+}
